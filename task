@@ -1,0 +1,22 @@
+package Java;
+
+public class Exercise {
+
+	public static void Exercise() {
+		int arr[]= {2,1,3};
+		System.out.print("[");
+		for(int i=0;i<arr.length;i++)
+		{
+		System.out.print(arr[i]);
+		System.out.print(" ");
+		}
+		System.out.print("]");
+			}
+	
+
+	public static void main(String[] args) {
+		Exercise();
+		
+	}
+
+}
